@@ -5,7 +5,10 @@
 		<div id="header">
 			<div id="logo">
 				<a href="/"><img src="images/logo.png" alt="LOGO" height="100" width="200"></a>
-			</div>
+			</div><h2>Trips</h2>
+
+
+				
 			<div id="navigation">
 				<ul>
 					<li class="selected"><a href="/">Home</a></li>
@@ -29,7 +32,16 @@
 				</p>
 			</div>
 
-			<div id="main">
+			<div id="main"><h2>Trips</h2>
+
+			{{#each trips}}
+				  <div>
+   				 <h3>{{name}}</h3>
+    				<p>{{description}}</p>
+    			<p>Price: ${{price}}</p>
+ 			 </div>
+			{{/each}}
+
 				<div class="box">
 					<h3>Latest Blog</h3>
 					<ul>

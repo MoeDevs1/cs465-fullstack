@@ -1,6 +1,13 @@
+var fs = require('fs');
+
 const index = (req, res) => {
-  res.render("index", {
-    title: "Travlr Getaways"
+  const trips = JSON.parse(
+    fs.readFileSync('./data/trips.json', 'utf8')
+  );
+
+  res.render('index', {
+    title: 'Travlr Getaways',
+    trips: trips
   });
 };
 

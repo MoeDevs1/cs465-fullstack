@@ -1,7 +1,7 @@
-const express = require("express");
+const express = require('express');
 const router = express.Router();
-const mainController = require("../controllers/main");
+const ctrlMain = require('../controllers/main');
 
-router.get("/", mainController.index);
+router.get('/', ctrlMain.index);
 
 module.exports = router;
